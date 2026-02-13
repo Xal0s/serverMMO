@@ -1,0 +1,13 @@
+# Rust
+/target/
+Cargo.lock
+
+# IDE - IntelliJ IDEA / CLion
+.idea/
+*.iml
+
+pgdata
+
+# OS
+.DS_Store
+Thumbs.db

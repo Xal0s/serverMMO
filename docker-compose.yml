@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:15
+    container_name: mmo_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: mmo_user
+      POSTGRES_PASSWORD: mmo_pass
+      POSTGRES_DB: mmo_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d
